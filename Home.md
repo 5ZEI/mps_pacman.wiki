@@ -27,7 +27,7 @@ A more detailed description: [here](http://ocw.cs.pub.ro/courses/mps/proiect/pro
 ##Milestones
 **10/28/2016**  - Forming the team and matching the roles
 
-**11/04/2016** - Choosing the technologies and creating the architectural image
+**11/04/2016** - Choosing the technologies and creating the project architecture
 
 **11/11/2016** - Implementation
 
