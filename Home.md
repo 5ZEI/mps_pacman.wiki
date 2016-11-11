@@ -39,6 +39,10 @@ A more detailed description: [here](http://ocw.cs.pub.ro/courses/mps/proiect/pro
 
 **Frameworks**: Node.js, HTML5, AngularJS, ECMAScript 6
 
+##Project arhitecture
+
+![](http://i.imgur.com/RiNKORW.png)
+
 
 
 
